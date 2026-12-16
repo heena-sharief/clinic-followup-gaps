@@ -12,6 +12,7 @@ All data in this project is made up. There are no real patients and no real prac
 | `02_no_next_visit.sql` | Who was last seen last month and has nothing booked? |
 | `03_payment_mismatches.sql` | Which days do posted payments not match the deposit report? |
 | `04_production_by_clinic.sql` | How far off is production when missed and cancelled visits are counted? |
+| `05_rebooking_with_treatment.sql` | How many patients who didn't rebook also need treatment? |
 
 ## What it found
 
@@ -26,14 +27,13 @@ Reports run as of December 15, 2026.
 
 14 payment and deposit totals didn't match.
 
-**[YOUR WORDS: Which result would you act on first if you ran this clinic, and why?]**
+I would start with the 75 patients who left without rebooking. It is something the front desk can start right away, and it can become a monthly workflow so follow-up happens every time. It also helps with unscheduled treatment. 18 of those patients have treatment that was never scheduled, worth $10,625, and their care could become more invasive the longer it waits.
 
 ## Dashboard
 
-![Dashboard](dashboard.png)
+![Dashboard](Dashboard.png)
 
 [View the interactive dashboard on Tableau Public](https://public.tableau.com/views/ClinicFollow-UpGaps/Dashboard1)
-
 
 ## The data
 
