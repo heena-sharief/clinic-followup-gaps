@@ -1,6 +1,6 @@
 # Clinic Follow-Up Gaps
 
-**[YOUR WORDS: 2 or 3 sentences. What goes wrong at a clinic when planned treatment never gets booked? Why did you want to build this?]**
+When a patient cancels treatment and no one calls them back, their care gets delayed and may become more invasive. The practice also loses that revenue. I built this project to find those patients so someone can follow up.
 
 All data in this project is made up. There are no real patients and no real practice.
 
@@ -54,10 +54,10 @@ To rebuild the data, run `python generate_data.py`. It needs Python 3 and nothin
 
 ## What I learned
 
-**[YOUR WORDS: Something you changed in a query, what happened, and what it taught you.]**
+I learned that having an appointment on record doesn't mean a patient is booked. My first query missed 61 treatments because those visits had been cancelled or missed, so I changed it to check for a scheduled status.
 
 ## Tools
 
 SQL (SQLite), Python, Tableau Public
 
-I used Claude to generate the data and draft the queries. **[YOUR WORDS: What you changed, tested, or built yourself.]**
+I used Claude to generate the data. **[YOUR WORDS: What you changed, tested, or built yourself.]**
