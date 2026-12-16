@@ -1,0 +1,702 @@
+treatment_id,patient_id,procedure_name,planned_date,fee,status
+1,3,Filling,2026-04-02,265,completed
+2,4,Filling,2026-09-21,280,completed
+3,7,Extraction,2026-01-29,335,completed
+4,7,Filling,2026-01-29,280,completed
+5,11,Night guard,2026-06-24,560,declined
+6,13,Root canal,2026-08-12,1175,planned
+7,15,Crown,2026-10-29,1375,planned
+8,15,Deep cleaning,2026-10-29,520,planned
+9,16,Root canal,2026-03-12,1190,completed
+10,17,Extraction,2026-09-14,310,completed
+11,21,Deep cleaning,2026-09-15,480,completed
+12,23,Deep cleaning,2026-03-06,505,declined
+13,24,Crown,2026-05-18,1330,declined
+14,25,Root canal,2026-09-08,1190,planned
+15,28,Root canal,2026-06-01,1150,completed
+16,28,Root canal,2026-11-24,1175,declined
+17,28,Filling,2026-11-24,220,planned
+18,32,Root canal,2026-04-08,1175,completed
+19,33,Extraction,2025-12-29,310,completed
+20,33,Deep cleaning,2026-06-19,505,completed
+21,33,Night guard,2026-06-19,520,planned
+22,35,Deep cleaning,2026-03-27,480,declined
+23,35,Crown,2026-03-27,1390,completed
+24,37,Night guard,2025-12-08,520,declined
+25,37,Crown,2025-12-08,1390,planned
+26,37,Root canal,2026-06-08,1150,completed
+27,40,Night guard,2026-05-04,560,completed
+28,43,Deep cleaning,2026-08-25,480,planned
+29,43,Extraction,2026-08-25,310,planned
+30,44,Extraction,2026-09-03,290,planned
+31,45,Extraction,2026-08-17,310,completed
+32,46,Filling,2026-02-02,265,planned
+33,46,Crown,2026-08-03,1350,completed
+34,47,Crown,2026-12-07,1350,planned
+35,47,Root canal,2026-12-07,1175,planned
+36,55,Night guard,2026-08-03,500,planned
+37,56,Filling,2026-07-13,240,completed
+38,59,Root canal,2026-08-20,1190,completed
+39,61,Root canal,2026-06-08,1150,completed
+40,61,Deep cleaning,2026-06-08,460,planned
+41,63,Filling,2026-08-25,280,planned
+42,65,Night guard,2026-04-03,545,completed
+43,66,Night guard,2026-10-30,520,planned
+44,67,Crown,2026-06-18,1350,completed
+45,69,Root canal,2026-12-01,1130,planned
+46,70,Night guard,2026-07-06,545,completed
+47,72,Night guard,2026-07-14,520,completed
+48,76,Root canal,2026-04-20,1175,completed
+49,77,Root canal,2026-09-14,1190,planned
+50,77,Extraction,2026-09-14,350,declined
+51,78,Extraction,2025-12-22,290,completed
+52,78,Extraction,2025-12-22,335,completed
+53,79,Crown,2026-05-13,1390,planned
+54,84,Extraction,2026-04-03,290,completed
+55,84,Extraction,2026-10-05,310,completed
+56,85,Root canal,2026-12-14,1130,planned
+57,87,Night guard,2026-11-23,545,completed
+58,88,Extraction,2026-10-22,350,completed
+59,89,Filling,2026-09-04,265,completed
+60,90,Extraction,2026-03-02,310,completed
+61,91,Extraction,2026-01-19,350,planned
+62,95,Root canal,2026-11-16,1190,planned
+63,96,Crown,2026-09-28,1390,declined
+64,96,Night guard,2026-09-28,545,completed
+65,98,Deep cleaning,2026-11-06,460,planned
+66,99,Crown,2026-05-04,1350,declined
+67,99,Crown,2026-12-02,1350,planned
+68,99,Crown,2026-12-02,1375,planned
+69,100,Crown,2026-03-17,1350,completed
+70,100,Night guard,2026-03-17,560,planned
+71,100,Night guard,2026-09-17,560,completed
+72,100,Night guard,2026-09-17,545,planned
+73,103,Extraction,2026-12-14,350,planned
+74,104,Extraction,2026-01-26,290,declined
+75,104,Filling,2026-07-21,265,completed
+76,104,Extraction,2026-07-21,290,completed
+77,105,Crown,2026-08-20,1390,planned
+78,107,Night guard,2026-09-08,545,completed
+79,108,Deep cleaning,2026-07-20,460,completed
+80,110,Extraction,2026-06-05,350,completed
+81,110,Extraction,2026-06-05,350,completed
+82,110,Extraction,2026-11-23,335,planned
+83,111,Root canal,2026-03-17,1130,planned
+84,112,Extraction,2026-11-23,335,planned
+85,112,Filling,2026-11-23,240,planned
+86,115,Filling,2026-01-29,240,completed
+87,115,Filling,2026-08-10,280,completed
+88,115,Extraction,2026-08-10,290,completed
+89,117,Extraction,2026-09-14,335,completed
+90,119,Crown,2026-10-22,1375,planned
+91,120,Filling,2026-02-16,240,completed
+92,120,Filling,2026-02-16,240,completed
+93,120,Crown,2026-08-10,1350,completed
+94,121,Crown,2026-09-08,1350,completed
+95,122,Root canal,2026-06-18,1175,completed
+96,125,Night guard,2026-12-01,545,planned
+97,126,Filling,2026-11-25,240,planned
+98,126,Filling,2026-11-25,220,declined
+99,128,Night guard,2026-11-16,545,planned
+100,128,Filling,2026-11-16,240,planned
+101,133,Crown,2026-03-20,1390,completed
+102,134,Crown,2026-07-13,1390,completed
+103,135,Extraction,2026-08-10,290,planned
+104,138,Filling,2026-08-26,220,completed
+105,140,Root canal,2026-08-27,1150,completed
+106,141,Filling,2026-10-13,220,planned
+107,143,Filling,2026-07-13,240,completed
+108,143,Extraction,2026-07-13,335,completed
+109,145,Crown,2026-06-01,1390,completed
+110,146,Crown,2026-05-18,1390,completed
+111,146,Deep cleaning,2026-11-23,505,planned
+112,150,Crown,2026-07-17,1390,planned
+113,154,Deep cleaning,2026-02-16,480,completed
+114,157,Crown,2026-11-27,1375,planned
+115,158,Extraction,2025-12-15,350,completed
+116,159,Deep cleaning,2026-02-02,520,completed
+117,163,Extraction,2026-07-22,335,declined
+118,164,Deep cleaning,2026-10-05,480,planned
+119,169,Crown,2026-01-23,1350,completed
+120,169,Filling,2026-07-20,240,declined
+121,171,Night guard,2026-03-19,500,planned
+122,171,Root canal,2026-03-19,1150,planned
+123,173,Deep cleaning,2025-12-24,505,completed
+124,173,Root canal,2026-12-08,1150,planned
+125,173,Deep cleaning,2026-12-08,505,planned
+126,179,Extraction,2026-04-10,310,planned
+127,179,Crown,2026-04-10,1375,completed
+128,182,Filling,2026-02-26,220,completed
+129,182,Extraction,2026-02-26,350,completed
+130,184,Root canal,2026-10-19,1150,declined
+131,185,Deep cleaning,2026-11-25,505,planned
+132,186,Filling,2026-02-23,240,planned
+133,186,Deep cleaning,2026-08-14,480,completed
+134,186,Filling,2026-08-14,280,declined
+135,187,Deep cleaning,2026-09-03,460,completed
+136,190,Crown,2026-11-27,1375,planned
+137,194,Extraction,2026-07-23,290,declined
+138,198,Night guard,2026-10-15,520,declined
+139,199,Root canal,2026-06-08,1150,completed
+140,199,Crown,2026-06-08,1330,completed
+141,200,Root canal,2026-07-14,1190,completed
+142,202,Deep cleaning,2026-06-15,520,completed
+143,204,Crown,2026-06-01,1390,completed
+144,205,Deep cleaning,2026-08-24,460,completed
+145,207,Crown,2026-11-02,1330,completed
+146,208,Deep cleaning,2026-11-20,505,planned
+147,208,Extraction,2026-11-20,350,planned
+148,209,Night guard,2025-12-08,520,completed
+149,210,Root canal,2026-03-27,1175,declined
+150,212,Filling,2026-11-19,240,completed
+151,213,Night guard,2026-11-09,545,planned
+152,219,Root canal,2026-09-08,1150,planned
+153,220,Crown,2026-08-24,1330,completed
+154,221,Deep cleaning,2026-02-09,520,declined
+155,221,Root canal,2026-02-09,1150,completed
+156,221,Deep cleaning,2026-08-06,520,planned
+157,223,Crown,2026-02-02,1375,completed
+158,223,Night guard,2026-02-02,520,completed
+159,225,Root canal,2026-09-08,1150,planned
+160,225,Root canal,2026-09-08,1150,planned
+161,226,Filling,2026-04-22,240,planned
+162,227,Deep cleaning,2026-01-19,480,planned
+163,231,Crown,2026-11-30,1390,planned
+164,232,Deep cleaning,2026-05-06,460,completed
+165,232,Root canal,2026-11-09,1175,planned
+166,233,Root canal,2026-11-02,1190,planned
+167,236,Filling,2026-12-11,280,declined
+168,237,Night guard,2026-11-27,520,planned
+169,238,Crown,2026-11-19,1375,planned
+170,242,Extraction,2026-03-09,335,declined
+171,243,Filling,2026-08-07,220,completed
+172,247,Deep cleaning,2026-09-01,480,completed
+173,248,Deep cleaning,2026-10-01,520,completed
+174,252,Root canal,2026-07-13,1130,completed
+175,252,Deep cleaning,2026-07-13,505,planned
+176,255,Root canal,2026-07-08,1150,completed
+177,256,Deep cleaning,2026-09-21,520,completed
+178,257,Root canal,2026-04-27,1130,planned
+179,257,Deep cleaning,2026-04-27,480,completed
+180,257,Root canal,2026-11-20,1130,planned
+181,257,Deep cleaning,2026-11-20,480,planned
+182,260,Extraction,2026-11-02,350,planned
+183,262,Night guard,2026-07-28,560,completed
+184,263,Deep cleaning,2026-09-09,520,completed
+185,265,Root canal,2026-08-06,1150,completed
+186,265,Extraction,2026-08-06,290,completed
+187,270,Extraction,2026-09-09,310,completed
+188,272,Deep cleaning,2026-09-22,480,planned
+189,274,Filling,2026-09-28,240,completed
+190,276,Filling,2026-08-31,240,declined
+191,277,Deep cleaning,2026-12-07,460,planned
+192,277,Deep cleaning,2026-12-07,505,planned
+193,280,Filling,2025-12-09,240,declined
+194,281,Extraction,2026-06-15,310,planned
+195,283,Filling,2026-07-06,240,planned
+196,284,Night guard,2026-02-27,560,planned
+197,286,Night guard,2026-09-08,560,completed
+198,287,Extraction,2026-02-02,310,planned
+199,289,Deep cleaning,2025-12-29,520,completed
+200,293,Extraction,2026-11-02,350,planned
+201,296,Root canal,2026-11-30,1130,completed
+202,297,Crown,2026-06-18,1350,completed
+203,301,Deep cleaning,2025-12-23,520,planned
+204,301,Deep cleaning,2026-06-08,460,planned
+205,302,Night guard,2026-05-13,500,planned
+206,302,Filling,2026-11-30,240,planned
+207,307,Deep cleaning,2026-04-06,480,planned
+208,308,Root canal,2026-07-06,1130,completed
+209,308,Crown,2026-07-06,1390,completed
+210,309,Night guard,2026-11-17,500,completed
+211,316,Deep cleaning,2026-11-04,480,planned
+212,318,Deep cleaning,2026-02-20,520,completed
+213,318,Root canal,2026-08-13,1150,completed
+214,321,Extraction,2026-08-20,310,completed
+215,321,Root canal,2026-08-20,1130,planned
+216,322,Crown,2026-12-14,1390,planned
+217,325,Night guard,2026-09-08,545,planned
+218,325,Filling,2026-09-08,265,planned
+219,327,Crown,2025-12-26,1375,planned
+220,335,Night guard,2026-08-18,500,completed
+221,336,Filling,2026-05-26,240,completed
+222,337,Extraction,2026-04-24,335,declined
+223,337,Night guard,2026-04-24,500,completed
+224,339,Deep cleaning,2026-09-21,505,completed
+225,341,Root canal,2026-10-07,1190,completed
+226,341,Extraction,2026-10-07,335,completed
+227,342,Filling,2026-12-03,280,planned
+228,342,Root canal,2026-12-03,1190,planned
+229,344,Root canal,2025-12-31,1130,completed
+230,344,Crown,2026-06-22,1350,planned
+231,345,Deep cleaning,2026-03-27,480,planned
+232,348,Filling,2025-12-19,265,completed
+233,348,Crown,2026-06-22,1390,completed
+234,349,Night guard,2026-08-14,545,completed
+235,349,Root canal,2026-08-14,1190,completed
+236,350,Root canal,2026-03-18,1130,completed
+237,351,Crown,2026-09-02,1375,planned
+238,352,Deep cleaning,2026-07-06,505,planned
+239,353,Root canal,2026-04-21,1175,completed
+240,353,Deep cleaning,2026-11-23,480,planned
+241,355,Root canal,2026-09-21,1130,completed
+242,355,Night guard,2026-09-21,520,completed
+243,357,Night guard,2026-01-26,500,planned
+244,360,Extraction,2026-05-04,310,completed
+245,363,Root canal,2026-11-27,1150,planned
+246,363,Crown,2026-11-27,1330,planned
+247,364,Filling,2026-04-13,240,planned
+248,364,Root canal,2026-10-13,1150,completed
+249,364,Filling,2026-10-13,265,completed
+250,365,Filling,2026-07-23,240,completed
+251,365,Crown,2026-07-23,1330,completed
+252,366,Deep cleaning,2026-05-05,480,completed
+253,369,Filling,2026-03-16,220,planned
+254,375,Crown,2026-10-28,1350,planned
+255,375,Root canal,2026-10-28,1150,planned
+256,376,Filling,2026-12-04,265,planned
+257,377,Night guard,2026-10-29,520,completed
+258,379,Night guard,2026-05-08,545,planned
+259,382,Crown,2026-02-16,1390,planned
+260,383,Extraction,2026-09-02,350,completed
+261,384,Root canal,2026-09-21,1190,completed
+262,386,Root canal,2026-06-15,1190,planned
+263,391,Crown,2026-09-14,1350,completed
+264,392,Night guard,2026-05-14,560,completed
+265,392,Crown,2026-11-30,1350,planned
+266,392,Deep cleaning,2026-11-30,480,planned
+267,393,Extraction,2025-12-18,290,completed
+268,393,Extraction,2025-12-18,310,completed
+269,394,Night guard,2025-12-08,545,completed
+270,396,Filling,2026-11-16,265,planned
+271,397,Deep cleaning,2026-12-03,460,completed
+272,398,Deep cleaning,2026-02-16,505,planned
+273,400,Root canal,2026-09-10,1130,completed
+274,401,Filling,2026-08-12,240,completed
+275,402,Filling,2026-04-14,280,planned
+276,403,Root canal,2025-12-29,1130,completed
+277,403,Night guard,2025-12-29,520,planned
+278,410,Deep cleaning,2026-08-31,460,completed
+279,410,Extraction,2026-08-31,335,completed
+280,411,Night guard,2026-08-10,520,completed
+281,411,Deep cleaning,2026-08-10,505,completed
+282,414,Crown,2025-12-15,1350,planned
+283,414,Crown,2025-12-15,1350,completed
+284,415,Deep cleaning,2026-10-15,505,completed
+285,415,Root canal,2026-10-15,1175,planned
+286,418,Filling,2025-12-12,240,planned
+287,419,Root canal,2026-03-12,1130,completed
+288,419,Root canal,2026-03-12,1150,completed
+289,420,Crown,2026-01-27,1330,planned
+290,420,Deep cleaning,2026-08-20,460,completed
+291,422,Crown,2026-03-12,1330,completed
+292,422,Crown,2026-03-12,1350,completed
+293,422,Root canal,2026-09-11,1130,completed
+294,422,Deep cleaning,2026-09-11,520,planned
+295,423,Crown,2026-08-07,1330,completed
+296,424,Filling,2025-12-08,265,completed
+297,424,Filling,2025-12-08,240,completed
+298,425,Deep cleaning,2025-12-26,520,declined
+299,427,Deep cleaning,2026-07-27,460,planned
+300,428,Extraction,2026-09-10,290,completed
+301,430,Crown,2026-06-15,1330,completed
+302,431,Filling,2025-12-23,265,planned
+303,431,Root canal,2026-06-17,1175,completed
+304,432,Filling,2026-05-27,265,planned
+305,433,Root canal,2026-09-14,1150,completed
+306,433,Crown,2026-09-14,1375,declined
+307,435,Deep cleaning,2025-12-30,505,planned
+308,435,Crown,2025-12-30,1350,completed
+309,435,Root canal,2026-07-14,1130,completed
+310,435,Deep cleaning,2026-07-14,505,planned
+311,437,Deep cleaning,2026-08-07,505,completed
+312,438,Root canal,2026-08-19,1150,planned
+313,439,Crown,2026-10-26,1375,planned
+314,439,Crown,2026-10-26,1350,declined
+315,440,Crown,2026-02-13,1350,declined
+316,445,Extraction,2026-09-08,290,completed
+317,445,Crown,2026-09-08,1350,completed
+318,446,Root canal,2026-09-18,1130,planned
+319,446,Deep cleaning,2026-09-18,460,declined
+320,447,Deep cleaning,2026-10-09,505,completed
+321,448,Night guard,2026-07-10,500,completed
+322,449,Night guard,2026-10-26,560,completed
+323,454,Root canal,2026-08-28,1150,completed
+324,456,Root canal,2026-04-13,1190,declined
+325,456,Filling,2026-10-16,240,planned
+326,459,Extraction,2026-08-17,290,declined
+327,461,Filling,2026-05-26,280,completed
+328,461,Filling,2026-05-26,240,completed
+329,462,Night guard,2026-10-12,520,completed
+330,462,Deep cleaning,2026-10-12,460,completed
+331,463,Night guard,2026-07-27,500,completed
+332,463,Deep cleaning,2026-07-27,480,completed
+333,465,Night guard,2026-08-17,520,completed
+334,465,Deep cleaning,2026-08-17,520,completed
+335,466,Filling,2026-03-03,240,completed
+336,466,Filling,2026-10-15,220,completed
+337,468,Night guard,2026-11-19,520,planned
+338,468,Night guard,2026-11-19,520,planned
+339,469,Crown,2026-06-15,1350,completed
+340,470,Root canal,2026-09-21,1175,completed
+341,475,Filling,2026-06-29,220,completed
+342,476,Filling,2026-01-13,240,completed
+343,476,Night guard,2026-07-01,520,completed
+344,476,Night guard,2026-07-01,520,completed
+345,477,Night guard,2026-03-23,500,completed
+346,477,Crown,2026-09-28,1350,planned
+347,478,Filling,2026-08-03,280,completed
+348,482,Filling,2026-06-18,240,completed
+349,486,Night guard,2026-02-06,560,declined
+350,491,Extraction,2026-02-24,335,completed
+351,493,Extraction,2026-04-29,290,completed
+352,493,Crown,2026-11-17,1375,completed
+353,495,Deep cleaning,2026-06-04,460,planned
+354,498,Night guard,2026-09-11,560,declined
+355,499,Root canal,2026-06-25,1150,completed
+356,500,Night guard,2026-11-12,520,planned
+357,504,Crown,2026-10-12,1330,completed
+358,507,Deep cleaning,2026-01-23,505,planned
+359,508,Night guard,2026-07-21,545,completed
+360,508,Extraction,2026-07-21,310,declined
+361,509,Filling,2026-09-14,280,completed
+362,510,Extraction,2026-11-09,335,planned
+363,518,Extraction,2026-07-24,335,completed
+364,521,Deep cleaning,2026-02-04,480,planned
+365,524,Crown,2026-04-06,1375,completed
+366,528,Deep cleaning,2026-05-26,460,declined
+367,528,Filling,2026-05-26,220,completed
+368,528,Deep cleaning,2026-11-30,480,planned
+369,528,Deep cleaning,2026-11-30,480,declined
+370,529,Crown,2025-12-29,1390,completed
+371,530,Deep cleaning,2026-12-08,460,planned
+372,531,Filling,2026-11-09,280,planned
+373,532,Night guard,2026-07-09,520,completed
+374,536,Root canal,2026-04-06,1150,completed
+375,536,Extraction,2026-04-06,310,completed
+376,536,Crown,2026-10-08,1375,declined
+377,543,Deep cleaning,2026-01-02,505,completed
+378,543,Crown,2026-08-05,1350,completed
+379,544,Deep cleaning,2026-06-02,505,completed
+380,544,Night guard,2026-06-02,520,planned
+381,545,Root canal,2026-11-19,1130,planned
+382,545,Filling,2026-11-19,280,planned
+383,546,Night guard,2026-08-07,545,planned
+384,548,Filling,2026-10-28,280,declined
+385,552,Extraction,2026-11-16,335,completed
+386,553,Crown,2026-02-25,1375,completed
+387,554,Filling,2026-04-30,240,completed
+388,554,Deep cleaning,2026-04-30,480,completed
+389,555,Night guard,2026-03-30,520,planned
+390,555,Extraction,2026-03-30,335,completed
+391,556,Night guard,2026-08-10,520,completed
+392,560,Deep cleaning,2026-03-30,480,completed
+393,560,Crown,2026-03-30,1330,completed
+394,560,Root canal,2026-09-24,1130,completed
+395,561,Crown,2026-10-05,1330,declined
+396,562,Root canal,2026-11-09,1190,planned
+397,563,Crown,2026-10-21,1350,planned
+398,565,Filling,2026-11-19,280,planned
+399,569,Root canal,2026-07-20,1175,completed
+400,569,Crown,2026-07-20,1350,declined
+401,572,Filling,2026-10-28,240,planned
+402,572,Extraction,2026-10-28,310,completed
+403,573,Crown,2026-08-19,1375,completed
+404,575,Extraction,2026-09-21,290,completed
+405,577,Filling,2026-07-07,280,planned
+406,578,Filling,2026-07-31,240,completed
+407,581,Night guard,2026-05-04,560,completed
+408,583,Filling,2026-08-03,265,planned
+409,585,Filling,2026-02-02,240,completed
+410,590,Root canal,2026-06-15,1175,completed
+411,592,Root canal,2026-02-19,1130,completed
+412,592,Root canal,2026-02-19,1190,completed
+413,592,Deep cleaning,2026-08-10,505,completed
+414,594,Night guard,2026-06-04,520,completed
+415,594,Extraction,2026-12-01,290,planned
+416,595,Deep cleaning,2026-01-05,520,declined
+417,596,Extraction,2026-04-16,350,completed
+418,597,Deep cleaning,2026-01-28,480,completed
+419,597,Extraction,2026-08-25,310,completed
+420,600,Deep cleaning,2026-11-30,520,planned
+421,601,Filling,2026-08-17,240,completed
+422,602,Filling,2026-11-23,240,planned
+423,604,Night guard,2026-11-27,560,planned
+424,606,Filling,2026-05-05,240,completed
+425,608,Extraction,2026-01-07,335,completed
+426,608,Extraction,2026-01-07,350,planned
+427,611,Root canal,2026-06-19,1130,completed
+428,612,Night guard,2026-12-02,520,planned
+429,615,Night guard,2026-05-26,560,completed
+430,616,Night guard,2026-08-10,520,completed
+431,617,Filling,2026-09-22,240,completed
+432,618,Filling,2026-08-28,280,completed
+433,619,Deep cleaning,2026-08-03,480,planned
+434,619,Deep cleaning,2026-08-03,480,completed
+435,621,Baby tooth crown,2025-12-29,370,completed
+436,626,Sealants,2026-01-26,160,completed
+437,627,Extraction,2026-11-24,180,planned
+438,629,Sealants,2026-11-05,160,planned
+439,630,Filling,2026-01-12,190,completed
+440,630,Space maintainer,2026-08-10,435,planned
+441,631,Baby tooth crown,2026-10-28,330,completed
+442,644,Filling,2026-05-18,215,completed
+443,646,Sealants,2026-02-06,160,completed
+444,646,Extraction,2026-08-27,180,completed
+445,648,Space maintainer,2026-09-03,390,completed
+446,649,Baby tooth crown,2026-12-14,370,planned
+447,650,Space maintainer,2026-01-16,435,completed
+448,650,Baby tooth crown,2026-01-16,355,planned
+449,652,Space maintainer,2026-11-23,410,planned
+450,652,Space maintainer,2026-11-23,435,completed
+451,654,Sealants,2026-06-30,200,completed
+452,656,Baby tooth crown,2026-03-02,370,completed
+453,656,Sealants,2026-03-02,200,completed
+454,656,Sealants,2026-08-24,140,completed
+455,659,Extraction,2026-07-20,220,completed
+456,660,Sealants,2026-10-26,200,planned
+457,660,Baby tooth crown,2026-10-26,330,completed
+458,661,Baby tooth crown,2026-01-06,310,completed
+459,661,Baby tooth crown,2026-01-06,310,completed
+460,664,Baby tooth crown,2025-12-05,310,planned
+461,664,Filling,2026-05-20,215,declined
+462,666,Extraction,2026-08-03,180,completed
+463,666,Baby tooth crown,2026-08-03,330,completed
+464,667,Baby tooth crown,2026-03-20,355,completed
+465,669,Filling,2026-10-16,190,planned
+466,669,Filling,2026-10-16,215,declined
+467,670,Baby tooth crown,2026-06-22,310,completed
+468,673,Sealants,2026-10-02,185,completed
+469,674,Baby tooth crown,2026-07-16,330,completed
+470,675,Extraction,2026-10-28,220,completed
+471,676,Extraction,2026-10-05,160,completed
+472,676,Sealants,2026-10-05,160,completed
+473,679,Extraction,2026-04-29,180,completed
+474,679,Space maintainer,2026-04-29,410,completed
+475,680,Space maintainer,2026-06-12,450,completed
+476,680,Baby tooth crown,2026-06-12,330,completed
+477,681,Extraction,2026-11-11,205,planned
+478,688,Filling,2025-12-04,215,completed
+479,688,Space maintainer,2026-06-22,410,planned
+480,688,Sealants,2026-06-22,160,completed
+481,690,Extraction,2026-07-10,220,planned
+482,690,Extraction,2026-07-10,180,completed
+483,692,Space maintainer,2026-08-17,450,completed
+484,693,Filling,2026-01-07,230,planned
+485,695,Extraction,2026-01-05,220,completed
+486,695,Space maintainer,2026-08-25,390,planned
+487,696,Extraction,2026-12-07,220,planned
+488,698,Space maintainer,2026-09-14,450,completed
+489,699,Baby tooth crown,2026-08-13,370,completed
+490,700,Baby tooth crown,2026-03-09,330,completed
+491,700,Baby tooth crown,2026-03-09,330,completed
+492,701,Space maintainer,2026-02-02,410,planned
+493,701,Extraction,2026-08-03,205,completed
+494,703,Baby tooth crown,2026-12-10,355,planned
+495,706,Extraction,2026-11-06,160,completed
+496,708,Space maintainer,2026-08-10,410,completed
+497,709,Extraction,2026-08-14,205,completed
+498,710,Extraction,2026-10-19,180,planned
+499,713,Extraction,2026-07-31,180,completed
+500,713,Filling,2026-07-31,215,completed
+501,714,Space maintainer,2026-11-23,435,planned
+502,718,Baby tooth crown,2026-11-23,330,planned
+503,721,Baby tooth crown,2026-06-24,310,completed
+504,721,Sealants,2026-06-24,140,planned
+505,722,Extraction,2026-03-02,180,completed
+506,722,Sealants,2026-03-02,160,completed
+507,723,Extraction,2026-03-16,180,declined
+508,724,Sealants,2025-12-30,185,planned
+509,724,Extraction,2025-12-30,220,planned
+510,726,Filling,2026-05-28,170,completed
+511,726,Sealants,2026-05-28,185,completed
+512,727,Filling,2026-12-01,190,planned
+513,727,Sealants,2026-12-01,140,planned
+514,728,Filling,2026-06-22,215,completed
+515,729,Extraction,2026-08-24,205,completed
+516,733,Space maintainer,2026-03-23,410,completed
+517,734,Space maintainer,2026-10-05,390,completed
+518,737,Sealants,2026-04-20,160,completed
+519,737,Space maintainer,2026-04-20,410,planned
+520,738,Sealants,2026-10-30,160,planned
+521,743,Extraction,2026-04-27,180,completed
+522,745,Space maintainer,2026-10-12,450,completed
+523,752,Space maintainer,2026-05-12,410,completed
+524,753,Filling,2026-07-17,230,completed
+525,754,Sealants,2026-10-06,200,completed
+526,757,Baby tooth crown,2026-06-22,330,planned
+527,757,Sealants,2026-06-22,140,completed
+528,762,Sealants,2026-08-24,160,completed
+529,763,Space maintainer,2026-06-15,410,planned
+530,765,Filling,2026-05-15,190,planned
+531,765,Extraction,2026-11-02,160,completed
+532,768,Filling,2026-10-28,215,completed
+533,768,Baby tooth crown,2026-10-28,355,planned
+534,770,Extraction,2026-12-10,160,planned
+535,771,Filling,2026-03-11,230,planned
+536,771,Sealants,2026-03-11,160,completed
+537,772,Filling,2026-02-23,215,completed
+538,773,Space maintainer,2026-09-14,435,planned
+539,776,Sealants,2026-07-27,160,completed
+540,776,Baby tooth crown,2026-07-27,330,completed
+541,782,Filling,2026-04-27,190,completed
+542,785,Baby tooth crown,2026-09-11,330,completed
+543,785,Sealants,2026-09-11,160,completed
+544,787,Extraction,2026-06-01,220,planned
+545,788,Extraction,2026-10-08,180,completed
+546,788,Filling,2026-10-08,215,completed
+547,790,Filling,2025-12-23,190,planned
+548,790,Baby tooth crown,2026-07-23,370,declined
+549,790,Sealants,2026-07-23,160,completed
+550,792,Filling,2026-08-14,190,completed
+551,792,Filling,2026-08-14,230,completed
+552,795,Sealants,2026-09-21,140,planned
+553,797,Space maintainer,2026-04-23,410,declined
+554,797,Space maintainer,2026-10-23,410,declined
+555,799,Baby tooth crown,2026-11-10,355,planned
+556,800,Baby tooth crown,2026-09-08,330,planned
+557,800,Extraction,2026-09-08,180,completed
+558,803,Sealants,2025-12-18,185,planned
+559,803,Space maintainer,2025-12-18,450,completed
+560,803,Extraction,2026-12-03,160,planned
+561,803,Space maintainer,2026-12-03,410,planned
+562,804,Space maintainer,2026-04-08,450,completed
+563,804,Baby tooth crown,2026-10-05,370,planned
+564,804,Baby tooth crown,2026-10-05,310,completed
+565,806,Filling,2026-08-31,170,declined
+566,807,Baby tooth crown,2026-11-23,355,planned
+567,811,Baby tooth crown,2026-06-15,310,completed
+568,814,Sealants,2026-02-23,185,completed
+569,814,Filling,2026-02-23,190,declined
+570,816,Baby tooth crown,2026-06-25,310,completed
+571,816,Filling,2026-12-14,190,planned
+572,817,Filling,2026-05-05,190,planned
+573,817,Baby tooth crown,2026-05-05,310,completed
+574,823,Extraction,2026-04-13,180,declined
+575,823,Sealants,2026-10-13,200,completed
+576,823,Baby tooth crown,2026-10-13,330,completed
+577,824,Space maintainer,2026-04-13,410,completed
+578,824,Space maintainer,2026-04-13,435,completed
+579,826,Extraction,2026-09-17,180,completed
+580,829,Extraction,2026-05-15,180,completed
+581,829,Space maintainer,2026-11-03,410,declined
+582,830,Extraction,2026-08-13,180,completed
+583,831,Sealants,2026-10-08,200,completed
+584,833,Baby tooth crown,2026-06-18,330,completed
+585,834,Space maintainer,2026-01-07,390,completed
+586,834,Sealants,2026-01-07,160,planned
+587,836,Filling,2026-03-03,190,planned
+588,836,Extraction,2026-03-03,180,completed
+589,837,Extraction,2026-12-11,180,planned
+590,839,Sealants,2025-12-19,200,completed
+591,839,Baby tooth crown,2025-12-19,330,completed
+592,840,Baby tooth crown,2026-08-11,330,declined
+593,844,Extraction,2026-03-13,180,completed
+594,844,Filling,2026-09-08,190,declined
+595,847,Filling,2026-10-12,190,planned
+596,849,Space maintainer,2026-01-26,435,completed
+597,851,Sealants,2026-08-03,160,completed
+598,854,Sealants,2026-09-28,140,completed
+599,855,Extraction,2026-05-18,160,completed
+600,855,Baby tooth crown,2026-12-02,370,planned
+601,856,Baby tooth crown,2026-09-18,330,completed
+602,859,Sealants,2026-11-23,200,declined
+603,861,Baby tooth crown,2026-09-28,355,planned
+604,861,Baby tooth crown,2026-09-28,355,completed
+605,862,Baby tooth crown,2026-10-15,310,declined
+606,864,Baby tooth crown,2026-01-12,370,declined
+607,864,Sealants,2026-01-12,160,planned
+608,865,Sealants,2026-11-16,185,planned
+609,872,Sealants,2026-11-02,160,planned
+610,872,Sealants,2026-11-02,140,planned
+611,873,Baby tooth crown,2026-01-28,355,completed
+612,877,Space maintainer,2026-07-06,390,completed
+613,879,Extraction,2026-11-09,220,planned
+614,881,Space maintainer,2026-09-08,390,completed
+615,882,Extraction,2026-02-10,180,completed
+616,882,Baby tooth crown,2026-02-10,310,completed
+617,882,Sealants,2026-09-08,160,completed
+618,885,Baby tooth crown,2025-12-05,330,planned
+619,886,Sealants,2026-10-12,140,completed
+620,889,Baby tooth crown,2026-07-27,370,planned
+621,891,Baby tooth crown,2025-12-29,370,completed
+622,891,Space maintainer,2025-12-29,410,completed
+623,892,Filling,2026-08-18,230,completed
+624,897,Sealants,2026-10-26,160,planned
+625,898,Space maintainer,2026-02-16,450,planned
+626,898,Extraction,2026-02-16,160,completed
+627,898,Baby tooth crown,2026-08-31,370,completed
+628,900,Baby tooth crown,2026-10-05,330,completed
+629,901,Sealants,2026-10-14,160,completed
+630,903,Filling,2026-08-10,230,planned
+631,904,Extraction,2026-12-04,220,planned
+632,905,Sealants,2026-02-17,185,completed
+633,906,Space maintainer,2026-07-06,410,completed
+634,906,Space maintainer,2026-07-06,390,planned
+635,907,Sealants,2026-11-23,200,planned
+636,907,Baby tooth crown,2026-11-23,310,declined
+637,910,Sealants,2026-01-06,160,completed
+638,910,Sealants,2026-07-06,140,declined
+639,912,Sealants,2025-12-22,185,declined
+640,913,Space maintainer,2026-03-04,390,planned
+641,914,Sealants,2026-10-21,160,planned
+642,917,Space maintainer,2026-03-30,410,declined
+643,918,Baby tooth crown,2026-07-29,355,completed
+644,919,Filling,2026-10-21,215,declined
+645,922,Sealants,2026-07-09,160,planned
+646,923,Extraction,2026-01-08,205,completed
+647,923,Sealants,2026-01-08,200,completed
+648,924,Space maintainer,2025-12-23,410,planned
+649,925,Extraction,2026-05-11,220,planned
+650,926,Extraction,2026-08-24,180,completed
+651,928,Sealants,2026-07-30,160,planned
+652,930,Filling,2026-03-10,170,completed
+653,933,Sealants,2026-07-14,185,planned
+654,934,Sealants,2026-08-10,185,completed
+655,936,Baby tooth crown,2026-01-28,330,planned
+656,936,Filling,2026-07-22,170,planned
+657,938,Filling,2026-12-02,230,planned
+658,939,Extraction,2026-04-24,205,completed
+659,939,Extraction,2026-11-16,205,completed
+660,940,Space maintainer,2026-10-27,410,completed
+661,942,Baby tooth crown,2026-04-15,355,completed
+662,945,Filling,2026-08-20,215,completed
+663,947,Extraction,2026-11-27,160,planned
+664,948,Sealants,2026-08-13,160,completed
+665,953,Baby tooth crown,2026-10-12,355,planned
+666,954,Extraction,2026-03-30,180,completed
+667,955,Baby tooth crown,2026-07-30,310,completed
+668,955,Filling,2026-07-30,190,planned
+669,957,Sealants,2026-10-05,185,declined
+670,959,Filling,2026-11-12,190,declined
+671,960,Extraction,2026-08-31,220,completed
+672,961,Baby tooth crown,2026-08-17,330,planned
+673,961,Space maintainer,2026-08-17,390,completed
+674,962,Sealants,2026-06-19,160,planned
+675,968,Baby tooth crown,2026-09-14,330,planned
+676,968,Extraction,2026-09-14,160,planned
+677,969,Sealants,2025-12-15,200,planned
+678,971,Extraction,2026-08-10,180,planned
+679,971,Space maintainer,2026-08-10,390,declined
+680,972,Space maintainer,2025-12-29,390,planned
+681,974,Baby tooth crown,2026-06-24,370,planned
+682,974,Space maintainer,2026-06-24,410,completed
+683,976,Space maintainer,2026-08-06,435,completed
+684,978,Extraction,2026-01-22,180,completed
+685,979,Space maintainer,2025-12-15,410,completed
+686,979,Extraction,2025-12-15,160,planned
+687,979,Extraction,2026-06-15,205,declined
+688,981,Sealants,2026-11-09,200,completed
+689,983,Extraction,2026-04-20,205,completed
+690,984,Extraction,2026-08-24,220,planned
+691,987,Sealants,2026-10-23,185,completed
+692,990,Space maintainer,2026-03-11,410,planned
+693,991,Extraction,2026-01-26,220,completed
+694,991,Baby tooth crown,2026-07-17,330,planned
+695,992,Filling,2026-03-23,190,completed
+696,996,Baby tooth crown,2026-04-30,370,completed
+697,997,Extraction,2025-12-24,180,planned
+698,997,Baby tooth crown,2025-12-24,355,completed
+699,997,Baby tooth crown,2026-06-19,330,completed
+700,999,Sealants,2025-12-22,185,completed
+701,1000,Extraction,2026-08-26,220,completed
