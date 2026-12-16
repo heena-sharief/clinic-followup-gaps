@@ -30,7 +30,10 @@ Reports run as of December 15, 2026.
 
 ## Dashboard
 
-**[ADD: screenshot and Tableau Public link]**
+![Dashboard](dashboard.png)
+
+[View the interactive dashboard on Tableau Public](https://public.tableau.com/views/ClinicFollow-UpGaps/Dashboard1)
+
 
 ## The data
 
@@ -60,4 +63,4 @@ I learned that having an appointment on record doesn't mean a patient is booked.
 
 SQL (SQLite), Python, Tableau Public
 
-I used Claude to generate the data. **[YOUR WORDS: What you changed, tested, or built yourself.]**
+I used Claude to generate the data. I ran and tested each query, corrected an early version that skipped cancelled and missed visits, and built the Tableau dashboard.
